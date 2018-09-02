@@ -13,11 +13,13 @@ This section will contain links to all of the course assignments.  They are grou
 If you believe you can show your understanding of certain materials in another manner (excluding the project management section), please discuss with your teacher _well ahead_ of the deadline.
 
 #### Project Management:
-* [Air Systems](./Air-Systems) - **changes probable**
-* [Water Systems](./Water-Systems) - **changes probable**
-* [Fire Systems](./Fire-Systems) - **changes probable**
+* [Git Hub Courses](lab.github.com) - **changes probable**
+* [Coding Challenges](./Coding Challenges) - **changes probable**
+* [Micro-Bit](./Micro-Bit) - **changes probable**
 
 #### Programming Concepts
+* [Khan Academy](www.khanacademy.org)
+* [Free Code Camp](www.freecodecamp.org)
 * Changes coming...
 
 #### Digital Sage
@@ -28,7 +30,13 @@ If you believe you can show your understanding of certain materials in another m
 All of the course notes will be linked to through this section.  If you find other notes that you believe would prove useful for a particular item, please deposit a link to the IN drive folder "Suggested Notes".
 
 ## Resources
+#### Personal Learning Management
+* 2x2 Rubiks Cube is great to test yourself on procedural thinking and help understand your own learning needs.
+* GitHub Profile: To make your interests, current workflow, and aspirations known to the Open Source community as well to other interested parties.
+
 #### Editor(s) and Installed Software
+* p5 online editor: editor.p5js.org
+* OpenProcessing.org: I will use this to help deliver a clean workflow towards exploring the world of generative algorithmic design using p5.js(javascript) and processing(java).
 * Code::Blocks would be useful for **C++**
 * Visual Studio Code and Atom are useful for almost any language
 * Notepad++ would be useful for **Lua, Love2D, Python, Java, JavaScript, HTML, CSS, (almost any language)**
