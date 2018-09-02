@@ -5,14 +5,18 @@
 
 ## Assignments
 #### Project Management:
-* [Air Systems](./Air-Systems) - **changes probable**
+* [GitHub Use](./GitHub-Use) - **changes probable**
 * [Water Systems](./Water-Systems) - **changes probable**
 * [Fire Systems](./Fire-Systems) - **changes probable**
 
 #### Programming Concepts
-* Changes coming
+* KhanAcademy.org
+* CodeSignal
+* FreeCodecamp.org
 
 #### Digital Sage
+* Creative Coding Sessions
+* 
 * Changes coming
 
 ## Example Programs
