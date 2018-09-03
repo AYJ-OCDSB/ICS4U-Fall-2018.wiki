@@ -51,3 +51,4 @@ All of the course notes will be linked to through this section.  If you find oth
 * [Daniel Shiffman - p5.js Introductory Tutorials](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
 * [Daniel Shiffman - p5.js Data Sources](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6a-SQiI4RtIwuOrLJGnel0r)
 * [Nature of Code (p5js) - Code Examples Repo](https://github.com/shiffman/The-Nature-of-Code-Examples-p5.js/)
+* [2Pi interactive website of work example](http://nature.doublepi.me/walkers)
