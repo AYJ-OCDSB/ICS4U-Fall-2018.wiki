@@ -16,7 +16,7 @@
 
 #### Digital Sage
 * Creative Coding Sessions
-* 
+* [Emerging Technology](./Emerging-Technology)
 * Changes coming
 
 ## Example Programs
