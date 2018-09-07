@@ -1,7 +1,8 @@
 # Submission Details
-* All of your work must be easily identifiable as your own.
+* All of your work must be easily identifiable as your own. **(Using GitHub/Git in your workflow)**
 * Ensure your work is **always** your own.
-* Please submit all of your work to the IN drive.  
+* Please have all of your work in your GitHub repository. **(If you work is local, it does not exist to me/anyone _yet_)**
+* Please submit all of your work using Google Classroom.  
   * Each individual assignment will give you information on what to submit.
 
 # Due Dates
