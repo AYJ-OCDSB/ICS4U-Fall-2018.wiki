@@ -1,6 +1,6 @@
 ## Task(s)
 
-Choose an emerging technology from the list below and create a report in any style, using any method of delivery (excluding a word processing document), that focuses on:
+Choose an emerging technology from the list below and create a website(HTML/CSS/JS) that is hosted on GitHub using GitHub Pages, that focuses on:
 * The impacts (+ and -) of the emerging technology on societies and cultures around the world
 * The impacts (+ and -) of the emerging technology on the local and world economy
 * The impacts (+ and -) of the emerging technology on the environment, and how you would suggest lowering the negative impacts
@@ -11,11 +11,22 @@ Choose an emerging technology from the list below and create a report in any sty
 * Post-secondary education requirements for these careers.
 * What other fields of study are incorporated into the emerging technology? How is this vital to how the technology works?
 
-Be prepared to discuss your work and present-to-the-teacher the information that you have found. Be prepared to answer difficult questions and understand all of the acronyms in your presentation.
+Be prepared to have other students visit your website as they will be giving you feedback on:
+* What 3 things they learned.
+* What 1 thing they wish your website had.
 
-**Your sources _must_ include at least one "industry publication".** These include academic journals, defended thesis papers, peer-review articles, etc.
+discuss your work and present-to-the-teacher the information that you have found. Be prepared to answer difficult questions and understand all of the acronyms in your presentation.
 
-### Emerging Technology options
+**Your sources _must_ include at least one "industry publication".** These include academic journals, defended thesis papers, peer-review articles, etc. (or you must consult your teacher about your source.)
+
+One place to look is: [ResearchGate](https://ResearchGate.net) **Use your school email to log-in/sign-up** You will find a thriving research community here who is always looking to share, grow, and learn to say the least.
+
+### Emerging Technology options (_Yes, theoretical technology is technology, i.e. developments in pure Mathematics_)
+* Rational Trigonometry
+* Chromogeometry
+* Universal Hyperbolic Geometry
+* A new look at multi-set theory
+* Cubing (_Yes, the hobby for solving the cubes quickly!_)
 * Embodied Avatars
 * Fabric-embedded screens
 * Computational Photography
