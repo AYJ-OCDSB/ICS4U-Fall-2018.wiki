@@ -18,14 +18,16 @@ It is **your** responsibility to hand things in on time, and you will **not** be
 #### Programming Concepts
 | Concept | Semester 1 |
 | ---------  | --------------------- |
-| To be determined | To be determined |
+| Intro to HTML/CSS | To be determined |
 
 #### Digital Sage
 | Assignment | Semester 1 |
 | ---------  | --------------------- |
-| To be determined | To be determined |
+| Emerging Technology | Friday, September 21st |
 
 ## Sorted chronologically
 | Assignment/Concept | Semester 1 |
 | ---------  | --------------------- |
-| To be determined | To be determined |
+| GitHub Lab Courses | Friday, September 7th |
+| Intro to HTML/CSS, HTML/JS Making Webpages interactive, HTML/JS JQuery | Friday, September 14th |
+| Emerging Technology | Friday, September 21st |
