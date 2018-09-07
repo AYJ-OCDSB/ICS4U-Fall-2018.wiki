@@ -23,7 +23,8 @@ If you believe you can show your understanding of certain materials in another m
 * Changes coming...
 
 #### Digital Sage
-* Changes coming...
+* [Emerging Technology](./Emerging Technology)
+* [Creating Coding Sessions](./Creative Coding Sessions)
 
 ## Notes
 
