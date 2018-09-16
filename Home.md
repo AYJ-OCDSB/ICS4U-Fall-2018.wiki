@@ -5,7 +5,7 @@
 * [Course Outline](./Course-Overview)
 * [Overarching Learning Goals](./images/ICS4U.jpg) - **changes probable**
 * [Due Dates and Submission Details](./Due-Dates-and-Submission-Details)
-* [Assessment Breakdown](./Assessment Breakdown)
+* [Assessment Breakdown](./Assessment-Breakdown)
 
 ## Assignments
 
